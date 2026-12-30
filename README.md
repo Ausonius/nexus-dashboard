@@ -1,7 +1,7 @@
 # Nexus Dashboard
 
 [![Apri Nexus Dashboard in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Ausonius&repository=nexus-dashboard&category=integration)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-PayPal-ffdd00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://www.paypal.com/donate/?business=vdimauro84%40gmail.com&no_recurring=0&item_name=Buy%20Me%20a%20Coffee&currency_code=EUR)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-PayPal-ffdd00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://paypal.me/byvin)
 
 Integrazione custom per Home Assistant che registra automaticamente la card
 Nexus Dashboard, serve la card frontend `nexus-dashboard.js` e crea una plancia
