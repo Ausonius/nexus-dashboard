@@ -805,11 +805,16 @@ function adwIsFrigateEntity(app, id, s) {
       ctx.node.dataset.state = ds;
     },
     previewFixture: { state: 'eco' },
-    settingsSchema: { tabs: [{ id: 'sensors', label: 'Sensori nel popup', fields: [
-      { key: 'doors', type: 'entities', domain: ['binary_sensor', 'cover'], label: 'Porte', filter: (id, s, app) => secEntityMatch(id, s, 'doors', app) },
-      { key: 'windows', type: 'entities', domain: ['binary_sensor', 'cover'], label: 'Finestre', filter: (id, s, app) => secEntityMatch(id, s, 'windows', app) },
-      { key: 'sensors', type: 'entities', domain: ['binary_sensor'], label: 'Sensori movimento / presenza (PIR)', filter: (id, s, app) => secEntityMatch(id, s, 'sensors', app) }
-    ] }] }
+    settingsSchema: { tabs: [
+      { id: 'sensors', label: 'Sensori nel popup', fields: [
+        { key: 'doors', type: 'entities', domain: ['binary_sensor', 'cover'], label: 'Porte', filter: (id, s, app) => secEntityMatch(id, s, 'doors', app) },
+        { key: 'windows', type: 'entities', domain: ['binary_sensor', 'cover'], label: 'Finestre', filter: (id, s, app) => secEntityMatch(id, s, 'windows', app) },
+        { key: 'sensors', type: 'entities', domain: ['binary_sensor'], label: 'Sensori movimento / presenza (PIR)', filter: (id, s, app) => secEntityMatch(id, s, 'sensors', app) }
+      ] },
+      { id: 'pin', label: 'PIN', fields: [
+        { key: 'pin_enabled', type: 'checkbox', label: 'Richiedi il PIN per i comandi allarme' }
+      ] }
+    ] }
   });
 
   NEXUS_DASHBOARD_WIDGETS.register({
@@ -9800,7 +9805,7 @@ export class NexusDashboard extends HTMLElement {
     if (!id) return { ok: false, reason: 'entity' };
     const s = this._s(id);
     const a = (s && s.attributes) || {};
-    const pinRequired = !!(cfg.pin_enabled || a.code_format);
+    const pinRequired = !!cfg.pin_enabled;
     const data = { entity_id: id };
     const typed = codeOverride !== undefined && codeOverride !== null ? String(codeOverride).trim() : '';
     if (pinRequired) {
@@ -9882,7 +9887,7 @@ export class NexusDashboard extends HTMLElement {
         this._renderIcon(a[2], 'shield') + '<span>' + a[1] + '</span></button>'
     ).join('') + '</div>';
     html += '<div class="sec-msg" data-sec-msg></div>';
-    const pinRequired = !!(cfg.pin_enabled || (alarm && alarm.attributes && alarm.attributes.code_format));
+    const pinRequired = !!cfg.pin_enabled;
     if (pinRequired) {
       html += '<div class="sec-pin-row"><input type="password" class="set-input sec-pin" data-sec-pin inputmode="numeric" autocomplete="off" placeholder="Inserisci codice PIN"></div>';
     }
