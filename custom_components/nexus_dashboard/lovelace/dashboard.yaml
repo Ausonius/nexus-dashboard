@@ -1,0 +1,56 @@
+title: Nexus Dashboard
+views:
+  - title: "Home"
+    path: "home"
+    type: panel
+    cards:
+      - type: custom:nexus-dashboard
+        storage_key: home
+  - title: "Luci"
+    path: "luci"
+    type: panel
+    cards:
+      - type: custom:nexus-dashboard
+        storage_key: luci
+  - title: "Prese"
+    path: "prese"
+    type: panel
+    cards:
+      - type: custom:nexus-dashboard
+        storage_key: prese
+  - title: "Energia"
+    path: "energy"
+    type: panel
+    cards:
+      - type: custom:nexus-dashboard
+        storage_key: energy
+  - title: "Clima"
+    path: "clima"
+    type: panel
+    cards:
+      - type: custom:nexus-dashboard
+        storage_key: clima
+  - title: "Multimedia"
+    path: "media"
+    type: panel
+    cards:
+      - type: custom:nexus-dashboard
+        storage_key: media
+  - title: "Telecamere"
+    path: "cctv"
+    type: panel
+    cards:
+      - type: custom:nexus-dashboard
+        storage_key: cctv
+  - title: "Veicoli"
+    path: "ev"
+    type: panel
+    cards:
+      - type: custom:nexus-dashboard
+        storage_key: ev
+  - title: "Finestre"
+    path: "finestre"
+    type: panel
+    cards:
+      - type: custom:nexus-dashboard
+        storage_key: finestre

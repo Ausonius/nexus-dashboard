@@ -1,0 +1,43 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Installa Nexus Dashboard",
+        "description": "Registra automaticamente la custom card con cache-busting e crea una plancia dedicata pronta all'uso.",
+        "data": {
+          "create_dashboard": "Crea plancia dedicata automaticamente",
+          "url_path": "Percorso URL plancia (deve contenere un trattino, es. nexus-dashboard)",
+          "sidebar_title": "Titolo nella barra laterale",
+          "sidebar_icon": "Icona nella barra laterale (es. mdi:view-dashboard-variant)",
+          "show_in_sidebar": "Mostra nella barra laterale di Home Assistant",
+          "require_admin": "Accessibile solo agli amministratori"
+        }
+      }
+    },
+    "error": {
+      "invalid_url_path": "Usa solo lettere minuscole, numeri e almeno un trattino (es. nexus-dashboard)."
+    },
+    "abort": {
+      "already_configured": "Nexus Dashboard è già configurato."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opzioni Nexus Dashboard",
+        "description": "Modifica le impostazioni della plancia automatica. Al salvataggio l'integrazione si ricarica subito.",
+        "data": {
+          "create_dashboard": "Crea plancia dedicata automaticamente",
+          "url_path": "Percorso URL plancia (deve contenere un trattino, es. nexus-dashboard)",
+          "sidebar_title": "Titolo nella barra laterale",
+          "sidebar_icon": "Icona nella barra laterale (es. mdi:view-dashboard-variant)",
+          "show_in_sidebar": "Mostra nella barra laterale di Home Assistant",
+          "require_admin": "Accessibile solo agli amministratori"
+        }
+      }
+    },
+    "error": {
+      "invalid_url_path": "Usa solo lettere minuscole, numeri e almeno un trattino (es. nexus-dashboard)."
+    }
+  }
+}

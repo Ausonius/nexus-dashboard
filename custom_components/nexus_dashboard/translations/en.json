@@ -1,0 +1,43 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Install Nexus Dashboard",
+        "description": "Automatically registers the custom card with cache busting and creates a ready-to-use dedicated dashboard.",
+        "data": {
+          "create_dashboard": "Automatically create dedicated dashboard",
+          "url_path": "Dashboard URL path (must include a hyphen, e.g. nexus-dashboard)",
+          "sidebar_title": "Sidebar title",
+          "sidebar_icon": "Sidebar icon (e.g. mdi:view-dashboard-variant)",
+          "show_in_sidebar": "Show in Home Assistant sidebar",
+          "require_admin": "Admin only"
+        }
+      }
+    },
+    "error": {
+      "invalid_url_path": "Use only lowercase letters, numbers, and at least one hyphen (e.g. nexus-dashboard)."
+    },
+    "abort": {
+      "already_configured": "Nexus Dashboard is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Nexus Dashboard Options",
+        "description": "Update dedicated dashboard settings. Saving reloads the integration immediately.",
+        "data": {
+          "create_dashboard": "Automatically create dedicated dashboard",
+          "url_path": "Dashboard URL path (must include a hyphen, e.g. nexus-dashboard)",
+          "sidebar_title": "Sidebar title",
+          "sidebar_icon": "Sidebar icon (e.g. mdi:view-dashboard-variant)",
+          "show_in_sidebar": "Show in Home Assistant sidebar",
+          "require_admin": "Admin only"
+        }
+      }
+    },
+    "error": {
+      "invalid_url_path": "Use only lowercase letters, numbers, and at least one hyphen (e.g. nexus-dashboard)."
+    }
+  }
+}
